@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Animal Wrestling</string>
+    <string name="title_stadium_hub">ANIMAL WRESTLING WORLD</string>
+    <string name="subtitle_4k_arena">4K 3D CHAMPIONSHIP STADIUM</string>
+    <string name="section_featured_rivalries">FEATURED MAIN EVENTS</string>
+    <string name="section_game_modes">CHAMPIONSHIP MODES</string>
+    <string name="section_superstars">ANIMAL SUPERSTARS (10)</string>
+    <string name="action_fight_now">ENTER ARENA</string>
+    <string name="action_skip_entrance">SKIP ENTRANCE</string>
+    <string name="action_rematch">REMATCH</string>
+    <string name="action_back_hub">STADIUM HUB</string>
+    <string name="label_pc_controls">PC: WASD Move • J Punch • K Kick • Space Jump • L Block • Q Dodge • U Grapple • I Finisher • P Pin • T Tag • Mouse Drag Camera</string>
+</resources>

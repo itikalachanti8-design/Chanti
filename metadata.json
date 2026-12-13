@@ -1,0 +1,6 @@
+{
+  "name": "Animal Wrestling World",
+  "description": "Realistic 3D animal wrestling championship game featuring Sharukh Bhai the Hippo, 10 muscular animal superstars, cinematic entrances, live stadium crowds, and 9 game modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
